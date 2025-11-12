@@ -6,7 +6,7 @@ resource "aws_instance" "this" {
     instance_type = "t3.micro"
     tags = {
         Name = "Terraform-Demo"
-        purpose = "Terraform-Practice" 
+        purpose = "Terraform-Practice-module1" 
     }
 }
 
